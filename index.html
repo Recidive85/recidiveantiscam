@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecidiveAntiScam — Профессиональная база Roblox</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ФУТУРИСТИЧЕСКОЕ РАЗМЫТОЕ СВЕЧЕНИЕ НА ФОНЕ -->
+    <div class="glow-bg">
+        <div class="blob glow-center"></div>
+    </div>
+
+    <!-- ШАПКА САЙТА (ПРОЗРАЧНОЕ СТЕКЛО) -->
+    <header>
+        <div class="logo">Recidive<span>AntiScam</span></div>
+        <nav>
+            <a href="#database">👞 Список гарантов.</a>
+            <a href="#guide">🛡 Гайд по безопасности.</a>
+            <a href="#faq">🎃 Политика конфиденциальности.</a>
+        </nav>
+        <a href="https://t.me" target="_blank" class="btn-primary">Подать жалобу</a>
+    </header>
+
+    <main>
+        <!-- ГЛАВНЫЙ ЭКРАН (ВИДЕН СРАЗУ) -->
+        <section class="hero-section">
+            <span class="badge-top">Рецидив Анти-скам.</span>
+            <h1>Боишься сделки?<br>Проверь у нас в базе.</h1>
+            <p class="subtitle">Nickname, Telegram, Youtube, Tiktok — мнгновенно проверяется по строгой аргументации поданой иной жалобы.</p>
+            
+            <!-- СТРОКА ПОИСКА -->
+            <div class="search-wrapper">
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="playerInput" placeholder="Кого будем искать? например: @matrixxxc.">
+                    <button onclick="executeSearch()">Найти</button>
+                </div>
+                <div class="tags-hint">
+                    <span>Roblox</span><span>TikTok</span><span>Telegram</span><span>Youtube</span><span>Другое.</span>
+                </div>
+            </div>
+
+            <!-- ИНТЕРАКТИВНОЕ ОКНО С РЕЗУЛЬТАТАМИ ПОИСКА -->
+            <div id="searchResult" class="result-container hidden"></div>
+        </section>
+
+        <!-- ТОНКАЯ ЛИНЕЙНАЯ СЕТКА-РАЗДЕЛИТЕЛЬ АБЗАЦЕВ -->
+        <div class="section-divider"></div>
+
+        <!-- РАССЛЕДОВАНИЕ (ПЛАВНОЕ ПОЯВЛЕНИЕ ПРИ СКРОЛЛЕ) -->
+        <section id="guide" class="features-section scroll-fade">
+            <div class="section-header">
+                <span class="section-tag">Как не попасться на Скамера?</span>
+                <h2>Доверяй, но проверяй — особенно если предложение звучит слишком идеально.</h2>
+            </div>
+            
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="num">01</div>
+                    <div class="info">
+                        <h3>Фейковый сайт роблокса, требующий регистрацию повторно.</h3>
+                        <p>В 2026 году при сделках в Telegram группах было замечено несколько попыток кражи аккаунтов через нелегальную копию официального сайта Roblox. Обычно, такие сайты при заходе на их, имеют домен "Roblox.com.bzu" или иной недорогой домен. Никогда не вводите при переходе по таким ссылкам данные от своего аккаунта, Roblox никогда не требует при активных сохранениях браузера паролей или иной истории пользования — повторной аутификации. </p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="num">02</div>
+                    <div class="info">
+                        <h3>Гарант-дружище.</h3>
+                        <p>Если продавец/покупатель предлагает вам сделку через гаранта(своего), то проверяйте тчательно гарантируюещего сделку. Тем самым "гарантом" может оказаться друг человека который предлагает сделку. Лучше предлагайте своего гаранта проверенного на Recidive AntiScam, или же предложенных в Telegram-группах официальных доверенных группой гарантов.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="num">03</div>
+                    <div class="info">
+                        <h3>Код-элемента. </h3>
+                        <p>Не стоит верить по информации с записи экрана или скриншотах экрана. Их очень легко подделать с кодом-элемента сайта(F12). Чтобы не попасться просите на запись экрана без склейки обновить страницу сайта.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ТОНКАЯ ЛИНЕЙНАЯ СЕТКА-РАЗДЕЛИТЕЛЬ АБЗАЦЕВ -->
+        <div class="section-divider"></div>
+
+        <!-- АРСЕНАЛ (ПЛАВНОЕ ПОЯВЛЕНИЕ ПРИ СКРОЛЛЕ) -->
+        <section id="database" class="tools-section scroll-fade">
+            <div class="section-header">
+                <span class="section-tag">Наш арсенал против скама 💪🏻.</span>
+                <h2>Все гаранты. </h2>
+            </div>
+
+            <!-- СЕТКА ИНСТРУМЕНТОВ ИЗ ОРИГИНАЛА -->
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-head">
+                        <span class="hash-icon">🥇</span>
+                        <h3>@matrixxxc</h3>
+                    </div>
+                    <p>Проверенный гарант. Владелец проекта.</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-head">
+                        <span class="hash-icon">🥈</span>
+                        <h3>Отсутствует.</h3>
+                    </div>
+                    <p>Гарант не набран.</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-head">
+                        <span class="hash-icon">🥉</span>
+                        <h3>Отсутствует</h3>
+                    </div>
+                    <p>Гарант не набран.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RecidiveAntiScam. Быстро, безопасно, легально.<a href="#">Политика конфиденциальности.</a></p>
+    </footer>
+
+    <!-- ЧИСТЫЙ JS ТОЛЬКО ДЛЯ ОБРАБОТКИ КНОПКИ ПОИСКА -->
+    <script>
+        const scamDatabase = [
+            { username: "scammer_pro99", id: "123456", status: "Медиа", reason: "Обман на ценные лимитки. Многочисленный рецидив с фейк-аккаунтов." },
+            { username: "scammer_pro99", id: "123456", status: "Медиа", reason: "Обман на ценные лимитки. Многочисленный рецидив с фейк-аккаунтов." },
+            { username: "roblox_garant_fake", id: "789012", status: "Фейк-Гарант", reason: "Подделка отзывов. Скам на крупные суммы робуксов." }
+        ];
+
+        function executeSearch() {
+            const query = document.getElementById('playerInput').value.trim().toLowerCase();
+            const resultBox = document.getElementById('searchResult');
+            
+            if (query === "") {
+                resultBox.className = "result-container hidden";
+                return;
+            }
+
+            const target = scamDatabase.find(p => p.username.toLowerCase() === query || p.id === query);
+            resultBox.classList.remove('hidden');
+
+            if (target) {
+                resultBox.className = "result-container status-danger";
+                resultBox.innerHTML = `
+                    <div class="res-header"><span>НЕ ПРОВОДИТЕ СДЕЛКУ! ЭТО 100% СКАМ!</span><span class="badge">${target.status}</span></div>
+                    <div class="res-body"><p><strong>Идентификатор:</strong> ${target.username} (ID: ${target.id})</p><p><strong>Доказанные аргументы:</strong> ${target.reason}</p></div>
+                `;
+            } else {
+                resultBox.className = "result-container status-success";
+                resultBox.innerHTML = `
+                    <div class="res-header"><span>Пользователь не был занесен в нашу базу. </span></div>
+                    <div class="res-body"><p>Сделка разрешена, но сохраняйте бдительность, соблюдайте правила что-бы не попасться на обман.</p></div>
+                `;
+            }
+        }
+    </script>
+</body>
+</html>
